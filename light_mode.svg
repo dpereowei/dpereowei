@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="590" viewBox="0 0 1200 590" role="img" aria-labelledby="title desc">
+  <title id="title">Pereowei Daniel — neofetch profile</title>
+  <desc id="desc">An ASCII portrait beside terminal-style facts about Pereowei Daniel, a Site Reliability Engineer.</desc>
+
+  <style>
+    .frame { fill: #ffffff; stroke: #d0d7de; }
+    .bar { fill: #f6f8fa; }
+    .muted { fill: #57606a; }
+    .text { fill: #24292f; }
+    .key { fill: #0969da; }
+    .value { fill: #1f2328; }
+    .accent { fill: #bc4c00; }
+    .portrait { fill: #1f2328; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+  </style>
+
+  <rect class="frame" x="10" y="10" width="1180" height="570" rx="18" />
+  <path class="bar" d="M28 10h1144a18 18 0 0 1 18 18v38H10V28A18 18 0 0 1 28 10z" />
+  <circle cx="40" cy="38" r="7" fill="#ff5f56" />
+  <circle cx="64" cy="38" r="7" fill="#ffbd2e" />
+  <circle cx="88" cy="38" r="7" fill="#27c93f" />
+  <text class="muted mono" x="600" y="44" text-anchor="middle" font-size="16">pereowei@github:~</text>
+
+  <g class="portrait mono" font-size="19" font-weight="700" xml:space="preserve">
+    <text x="58" y="116">          .*##@@@@#*:.</text>
+    <text x="58" y="138">        *@@@@@@@@@@@@#*:</text>
+    <text x="58" y="160">      :@@@@###*******@*:#:</text>
+    <text x="58" y="182">.....*@@##***********#@: #*</text>
+    <text x="58" y="204">****#@#@*****:::*####*#@..@:</text>
+    <text x="58" y="226">****@:*#####*:::*#***#*@@#@#</text>
+    <text x="58" y="248">**:*@*###*******#**##**##@@@:</text>
+    <text x="58" y="270">**:*@@@#**##*#**#******####@*</text>
+    <text x="58" y="292">**:#@@##*******:***::**###@@*</text>
+    <text x="58" y="314">**:*@@###****##**#*****#@@@#</text>
+    <text x="58" y="336">****#@@@@**********#***#@@@@*</text>
+    <text x="58" y="358">**:** *@@##*##********#@#####.</text>
+    <text x="58" y="380">**:** *@#@@##****:***##@#####</text>
+    <text x="58" y="402">**:**  @@@@####***#####@@@@@*</text>
+    <text x="58" y="424">***####@@@@###@@@@@@##*#@@@@#::...</text>
+    <text x="58" y="446">@@@@@@@@@@@#**#####****#@@@@@@@@@@</text>
+    <text x="58" y="468">@@@@@@@@@@@@***********#@@@@@@@@@@</text>
+    <text x="58" y="490">@@@@@@@@@@@@@#********#@@@@@@@@@@@</text>
+    <text x="58" y="512">@@@@@@@@@@@@@@@@#####@@@@@@@@@@@@@</text>
+  </g>
+
+  <g class="mono" font-size="19">
+    <text x="600" y="112" font-size="23" font-weight="700">
+      <tspan class="accent">pereowei</tspan><tspan class="text">@</tspan><tspan class="key">github</tspan>
+    </text>
+    <text class="muted" x="600" y="139">----------------------------</text>
+
+    <text x="600" y="175"><tspan class="key" font-weight="700">OS</tspan><tspan class="text">: Cloud Native / Linux</tspan></text>
+    <text x="600" y="207"><tspan class="key" font-weight="700">Host</tspan><tspan class="text">: Fintech infrastructure</tspan></text>
+    <text x="600" y="239"><tspan class="key" font-weight="700">Kernel</tspan><tspan class="value">: Site Reliability Engineer</tspan></text>
+    <text x="600" y="271"><tspan class="key" font-weight="700">Uptime</tspan><tspan class="text">: booted November 2001</tspan></text>
+    <text x="600" y="303"><tspan class="key" font-weight="700">Packages</tspan><tspan class="text">: 56 public repositories</tspan></text>
+    <text x="600" y="335"><tspan class="key" font-weight="700">Shell</tspan><tspan class="text">: zsh + kubectl</tspan></text>
+    <text x="600" y="367"><tspan class="key" font-weight="700">Languages</tspan><tspan class="text">: Go, Python, HCL, TypeScript</tspan></text>
+    <text x="600" y="399"><tspan class="key" font-weight="700">Infra</tspan><tspan class="text">: Kubernetes, AWS, Terraform, Docker</tspan></text>
+    <text x="600" y="431"><tspan class="key" font-weight="700">Telemetry</tspan><tspan class="text">: Grafana, Prometheus, OpenTelemetry</tspan></text>
+    <text x="600" y="463"><tspan class="key" font-weight="700">Foreground</tspan><tspan class="value">: FabricOps</tspan></text>
+    <text x="600" y="495"><tspan class="key" font-weight="700">Location</tspan><tspan class="text">: Literal Center of the Universe</tspan></text>
+
+    <g transform="translate(600 528)">
+      <rect width="30" height="20" rx="2" fill="#f85149" />
+      <rect x="39" width="30" height="20" rx="2" fill="#d29922" />
+      <rect x="78" width="30" height="20" rx="2" fill="#3fb950" />
+      <rect x="117" width="30" height="20" rx="2" fill="#0969da" />
+      <rect x="156" width="30" height="20" rx="2" fill="#a371f7" />
+      <rect x="195" width="30" height="20" rx="2" fill="#db61a2" />
+      <rect x="234" width="30" height="20" rx="2" fill="#57606a" />
+      <rect x="273" width="30" height="20" rx="2" fill="#1f2328" />
+    </g>
+  </g>
+</svg>
